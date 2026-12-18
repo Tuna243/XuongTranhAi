@@ -1,0 +1,6 @@
+{
+  "name": "Xưởng Truyện AI — Ba lớp học của máy",
+  "description": "Ứng dụng hỗ trợ học sinh lớp 7 thực hiện Hoạt động 2 (viết kịch bản 3 khung) và Hoạt động 3 (tự vẽ, AutoDraw tại chỗ, chụp tranh vẽ tay tự nhận diện) và ghép truyện tranh 3 khung trong 1 bức ảnh.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
